@@ -14,7 +14,7 @@
  */
 
 var CONFIG = {
-  REWRITE: true,        // doi SKU theo MAP
+  REWRITE: false,        // doi SKU theo MAP
   SNIFF: true,         // do SKU that (dat true khi dang mo)
   NOTIFY: true,         // hien thong bao khi do duoc SKU moi (tat neu thay phien)
   SNIFF_ALL_HOSTS: false, // true = do ca host khong phai Google/Apple
